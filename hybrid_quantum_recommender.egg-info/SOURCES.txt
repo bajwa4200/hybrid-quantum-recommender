@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+hqrecommender/__init__.py
+hqrecommender/core.py
+hybrid_quantum_recommender.egg-info/PKG-INFO
+hybrid_quantum_recommender.egg-info/SOURCES.txt
+hybrid_quantum_recommender.egg-info/dependency_links.txt
+hybrid_quantum_recommender.egg-info/requires.txt
+hybrid_quantum_recommender.egg-info/top_level.txt
+tests/test_hqrecommender.py
